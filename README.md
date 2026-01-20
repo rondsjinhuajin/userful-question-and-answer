@@ -1,5 +1,9 @@
 # 用户考核管理系统
 
+_English version follows the Chinese section._
+
+This README is also available in English. Scroll down to **English Overview**.
+
 这是一个基于 React + TypeScript + Material-UI 开发的用户考核管理系统，从微信小程序迁移而来。
 
 ## 功能特性
@@ -118,3 +122,76 @@ npm run build
 4. 添加考试历史记录
 5. 添加证书查看功能
 6. 替换 Mock 数据为真实 API 接口
+
+---
+
+# English Overview
+
+This is a React + TypeScript + Material-UI user assessment management system migrated from a WeChat Mini Program.
+
+## Features
+- Assessment list with status tabs (Not Started, Passed, Failed, Expired) and name search
+- Exam page with randomized papers, single/multiple choice and true/false, countdown with auto-submit, localStorage answer persistence, answer sheet, submit confirmation
+- Result page with score stats, colored answer sheet, wrong-question view, per-question analysis
+
+## Stack
+- React 19
+- TypeScript
+- Material-UI (MUI)
+- React Router
+- localStorage
+
+## File Structure
+```
+userful-question-and-answer/
+├── types.ts              # Type definitions
+├── mockData.ts           # Mock data (random paper generation)
+├── AssessmentList.tsx    # Assessment list
+├── AssessmentExam.tsx    # Exam page
+├── AssessmentResult.tsx  # Result page
+└── README.md             # Docs
+```
+
+## Mock Data
+- `getQuestions()` randomly selects and shuffles questions each time
+- Answers stored in `localStorage` with key `answers_{assessmentId}`
+- Results stored in `localStorage` with key `result_{assessmentId}`
+
+## Usage in `react-preview-page`
+1) Files are placed under `src/assessment/`
+2) Routes
+   - `/assessment` — list
+   - `/assessment/exam/:id` — exam
+   - `/assessment/result/:id` — result
+3) Nav menu includes “用户考核管理” entry
+
+## Development
+```bash
+cd react-preview-page
+npm install
+npm run dev
+```
+
+## Build
+```bash
+npm run build
+```
+
+## Flow
+1) View list at `/assessment`, switch tabs, search by name
+2) Start an exam from a “Not Started” plan; paper is random; answers auto-save; navigate between questions; confirm submit shows unanswered count
+3) After submit, see score/accuracy/time, colored answer sheet, wrong questions, and per-question analysis
+
+## Notes
+1) Paper is randomized on each visit; previous answers do not carry over
+2) Countdown auto-submits when time is up
+3) Data is localStorage-only; clearing browser data removes it
+4) Currently mock data; replace with real APIs for production
+
+## Future Improvements
+1) Dedicated answer sheet page for quick navigation
+2) Wrong-question notebook
+3) Detailed analysis page
+4) Exam history
+5) Certificate viewing
+6) Replace mock data with real APIs
