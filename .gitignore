@@ -9,6 +9,8 @@ node_modules/
 # Production
 /dist
 /build
+/apps/web/dist
+/packages/*/dist
 
 # Misc
 .DS_Store

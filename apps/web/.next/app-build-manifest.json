@@ -1,0 +1,55 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-71e74e52e0a7cccf.js",
+      "static/chunks/d003c1c0-baf81f8ad72516f9.js",
+      "static/chunks/809-d4381abdba7fd451.js",
+      "static/chunks/main-app-22f162b064ff5b57.js",
+      "static/chunks/app/_not-found/page-fea9f3c5dbc27250.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-71e74e52e0a7cccf.js",
+      "static/chunks/d003c1c0-baf81f8ad72516f9.js",
+      "static/chunks/809-d4381abdba7fd451.js",
+      "static/chunks/main-app-22f162b064ff5b57.js",
+      "static/css/93be52d8c11c71e8.css",
+      "static/chunks/app/layout-ec7ba5202ce9a7f3.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-71e74e52e0a7cccf.js",
+      "static/chunks/d003c1c0-baf81f8ad72516f9.js",
+      "static/chunks/809-d4381abdba7fd451.js",
+      "static/chunks/main-app-22f162b064ff5b57.js",
+      "static/chunks/830-cf83691fb296486d.js",
+      "static/chunks/205-089b231652942e53.js",
+      "static/chunks/app/page-b07a5ada65931b5f.js"
+    ],
+    "/exam/[id]/page": [
+      "static/chunks/webpack-71e74e52e0a7cccf.js",
+      "static/chunks/d003c1c0-baf81f8ad72516f9.js",
+      "static/chunks/809-d4381abdba7fd451.js",
+      "static/chunks/main-app-22f162b064ff5b57.js",
+      "static/chunks/830-cf83691fb296486d.js",
+      "static/chunks/205-089b231652942e53.js",
+      "static/chunks/app/exam/[id]/page-2a2a261cc7b005ec.js"
+    ],
+    "/result/[id]/page": [
+      "static/chunks/webpack-71e74e52e0a7cccf.js",
+      "static/chunks/d003c1c0-baf81f8ad72516f9.js",
+      "static/chunks/809-d4381abdba7fd451.js",
+      "static/chunks/main-app-22f162b064ff5b57.js",
+      "static/chunks/830-cf83691fb296486d.js",
+      "static/chunks/205-089b231652942e53.js",
+      "static/chunks/app/result/[id]/page-f499a7ee8c67f4c8.js"
+    ],
+    "/answer-sheet/[id]/page": [
+      "static/chunks/webpack-71e74e52e0a7cccf.js",
+      "static/chunks/d003c1c0-baf81f8ad72516f9.js",
+      "static/chunks/809-d4381abdba7fd451.js",
+      "static/chunks/main-app-22f162b064ff5b57.js",
+      "static/chunks/830-cf83691fb296486d.js",
+      "static/chunks/205-089b231652942e53.js",
+      "static/chunks/app/answer-sheet/[id]/page-e2f2b89b769c50d0.js"
+    ]
+  }
+}
